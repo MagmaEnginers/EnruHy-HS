@@ -1,0 +1,14 @@
+{
+  "Group": "es.javierdev",
+  "Name": "EnruHy",
+  "Version": "1.0.0",
+  "Authors": [
+    {
+      "Name": "SrJavier"
+    }
+  ],
+  "Website": "",
+  "Main": "es.javierdev.EnruHy",
+  "ServerVersion": "*",
+  "Description": "Enrutado del proxy"
+}
